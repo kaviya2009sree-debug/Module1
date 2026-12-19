@@ -23,14 +23,7 @@ else:
 ```
 ## Output
 
-```
-Enter a number: 7
-ODD
-```
+<img width="312" height="157" alt="WhatsApp Image 2026-12-19 at 21 05 05 (1)" src="https://github.com/user-attachments/assets/e405e272-301e-4070-9a17-b051b62adffb" />
 
-```
-Enter a number: 10
-EVEN
-```
 ## Result
 Thus, the Python program to check whether a given number is even or odd using `if...else` statements was written and executed successfully.
