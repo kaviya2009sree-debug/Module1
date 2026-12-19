@@ -30,12 +30,7 @@ print("d:", d)
 
 ## Output
 
-```
-a is False
-b is True
-c: 2
-d: 9
-```
+<img width="323" height="177" alt="WhatsApp Image 2026-12-19 at 21 05 05" src="https://github.com/user-attachments/assets/6e6b78a1-df03-4897-97b9-e63045d0ca07" />
 
 ## Result
 Thus, the Python program to evaluate boolean and arithmetic expressions involving `True` and `False` was written and executed successfully.
