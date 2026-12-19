@@ -11,24 +11,16 @@ To write a Python program to read a string from the user and then print it.
 ## 💻 Program
 
 ```python
-a = int(input("Enter the real part: "))
-b = int(input("Enter the imaginary part: "))
+men_stepped_on_the_moon = input("Enter a string: ")
 
-x = complex(a, b)
-
-print("Complex number:", x)
-print("Real part:", x.real)
-print("Imaginary part:", x.imag)
+print(men_stepped_on_the_moon)
 ```
 
 ## Output
 ```
-Enter the real part: 3
-Enter the imaginary part: 4
-Complex number: (3+4j)
-Real part: 3.0
-Imaginary part: 4.0
+Enter a string: Neil Armstrong
+Neil Armstrong
 ```
 
 ## Result
-Thus, the Python program to read two integers, create a complex number from them, and print it along with its real and imaginary parts was written and executed successfully.
+Thus, the Python program to read a string from the user and print it was written and executed successfully.
