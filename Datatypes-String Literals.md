@@ -17,10 +17,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-```
-Enter a string: Neil Armstrong
-Neil Armstrong
-```
+<img width="360" height="96" alt="image" src="https://github.com/user-attachments/assets/119534aa-8583-4990-8012-2cf0465e9d9b" />
 
 ## Result
 Thus, the Python program to read a string from the user and print it was written and executed successfully.
